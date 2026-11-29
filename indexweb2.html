@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goa Technical Training Center</title>
+    <link rel="stylesheet" href="Style2.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Top Banner -->
+        <header class="tbanner">
+            <div class="logo1">⚔️</div>
+            <div class="bannertitle">
+                <h1>WELCOME TO GOA <br> TECHNICAL TRAINING CENTER</h1>
+            </div>
+            <div class="logo1">⚔️</div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <a href="#" class="btn">ARMY WEB</a>
+            <a href="#" class="btn">ORG & CHARTER</a>
+            <a href="#" class="btn">INSTITUTIONS</a>
+            <a href="#" class="btn">GALLERY</a>
+            <a href="#" class="btn">TELEDIR</a>
+        </nav>
+
+        <!-- Flash News Ticker -->
+        <div class="flash-info">
+            <span class="flash-label">FLASH-INFO</span>
+            <div class="ticker-wrap">
+                <p class="ticker-text">"Success isn't always about greatness. It's about consistency. Consistent hard work leads to success."</p>
+            </div>
+        </div>
+
+        <!-- Main 3-Column Content -->
+        <main class="main-grid">
+            <!-- Left Sidebar -->
+            <aside class="left-sidebar">
+                <div class="card">
+                    <div class="section-header">COMMANDANT</div>
+                    <div class="h-card">
+                        <img src="Catroon2.jpg" alt="Commandant Col Chandran" class="hod-img">
+                        <div class="hod-name">Commandant Col Chandran, SM</div>
+                    </div>
+                </div>
+
+                <div class="side-btn">
+                    <button class="pill-btn">PROFILE</button>
+                    <button class="pill-btn">VISION</button>
+                    <button class="pill-btn">GOALS</button>
+                </div>
+
+                <div class="vis-box">
+                    <div class="vis-title">VISITORS</div>
+                    <table class="vis-table">
+                        <thead>
+                            <tr>
+                                <th>Daily</th>
+                                <th>Monthly</th>
+                                <th>Yearly</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>124</td>
+                                <td>3,480</td>
+                                <td>41,920</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </aside>
+
+            <!-- Center Slideshow & Quick Links -->
+            <section class="center-content">
+                <div class="carousel-frame">
+                    <img id="slide-img" src="img2.jpg" alt="Important Events">
+                    <button class="slide-nav prev" onclick="changeSlide(-1)" aria-label="Previous Slide">&#10094;</button>
+                    <button class="slide-nav next" onclick="changeSlide(1)" aria-label="Next Slide">&#10095;</button>
+                    <div id="slide-caption" class="carousel-caption">IMP EVENTS</div>
+                </div>
+
+                <div class="carousel-dots" id="dots-container">
+                    <span class="dot dot-active" onclick="goToSlide(0)"></span>
+                    <span class="dot" onclick="goToSlide(1)"></span>
+                    <span class="dot" onclick="goToSlide(2)"></span>
+                    <span class="dot" onclick="goToSlide(3)"></span>
+                </div>
+
+                <div class="bottom-actions">
+                    <button class="pill-btn">WINNERS</button>
+                    <button class="pill-btn">FUNDS & GRANTS</button>
+                    <button class="pill-btn">TRG CALENDAR</button>
+                    <button class="pill-btn">POLICIES</button>
+                </div>
+            </section>
+
+            <!-- Right Sidebar -->
+            <aside class="right-sidebar">
+                <div class="card news-panel">
+                    <div class="section-header">LATEST NEWS</div>
+                    <ul class="info-list">
+                        <li><a href="#">Letter 04 Aug 25</a></li>
+                        <li><a href="#">Letter 05 Aug 25</a></li>
+                        <li><a href="#">Letter 06 Aug 25</a></li>
+                        <li><a href="#">Letter 07 Aug 25</a></li>
+                        <li><a href="#">Letter 08 Aug 25</a></li>
+                    </ul>
+                </div>
+
+                <div class="card message-panel">
+                    <div class="section-header">MESSAGES</div>
+                    <ul class="info-list">
+                        <li><a href="#">ASC Corps Day</a></li>
+                        <li><a href="#">75th DSC Corps Day</a></li>
+                        <li><a href="#">JUBILEE DAY SIGNAL</a></li>
+                        <li><a href="#">APTC Corps Day</a></li>
+                        <li><a href="#">ORD Corps Day</a></li>
+                    </ul>
+                </div>
+            </aside>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Best viewed on modern browsers (Chrome, Firefox, Edge)</p>
+            <p class="maintained">Web Site Maintained by IT CELL; Goa Technical Training Center</p>
+        </footer>
+    </div>
+
+    <script src="Script2.js"></script>
+</body>
+</html>
